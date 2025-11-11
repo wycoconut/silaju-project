@@ -127,3 +127,4 @@ Endpoints to try
 ## Useful tips
 
 - Model artifacts expected by `api_server.py` are in `models/` — filenames include a timestamp. Update `MODEL_TIMESTAMP` in `api_server.py` if you add new artifacts.
+- A WordPress Plugin was developed to use with this API.  Check out the project here : https://github.com/wycoconut/silaju-ai-plugin
