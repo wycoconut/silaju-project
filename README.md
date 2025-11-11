@@ -15,7 +15,7 @@ Small project that trains and serves a multi-label classifier for text (email de
 ## Requirements
 
 - Python: >= 3.13 (see `pyproject.toml`)
-- Recommended: create a virtual environment and install dependencies listed in `pyproject.toml`.
+- Recommended: create a virtual environment and install dependencies listed in `pyproject.toml` using [uv](https://github.com/astral-sh/uv).
 
 Quick install (from project root):
 
@@ -28,7 +28,19 @@ source .venv/bin/activate
 pip install -e .
 ```
 
-If you prefer a direct pip command using the most important packages:
+### Using uv to install dependencies
+
+If you want to use `uv` to install all Python dependencies (recommended for speed and reproducibility):
+
+```bash
+# install uv (if not installed)
+pip install uv
+
+# install all dependencies listed in pyproject.toml
+uv pip install -e .
+```
+
+### Alternatively, install main packages directly with pip
 
 ```bash
 pip install fastapi uvicorn pandas scikit-learn joblib openai openrouter supabase
@@ -115,15 +127,3 @@ Endpoints to try
 ## Useful tips
 
 - Model artifacts expected by `api_server.py` are in `models/` — filenames include a timestamp. Update `MODEL_TIMESTAMP` in `api_server.py` if you add new artifacts.
-- If you need to regenerate `credential.example.json` keys or want a key checker script, I can add a small validation script to verify the JSON keys are present and non-placeholder.
-
-## Questions for you
-
-1. Would you like me to add `.config/credentials.json` to `.gitignore` automatically?
-2. Do you want a small `scripts/validate_credentials.py` I can add that checks keys and prints helpful errors?
-3. Are there any other external services or keys I missed that you'd like documented in the README?
-
----
-If you want, I can also add a short example `curl` or Python example showing how to call `/predict` and a small credentials validation script.
-
-EOF
