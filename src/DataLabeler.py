@@ -27,7 +27,7 @@ OPENROUTER_MODEL_NAME = "openai/gpt-oss-20b:free"
 # This is used ONLY when USE_LOCAL_AI is True
 # LM Studio's default port is 1234. We use /v1 for OpenAI compatibility.
 LOCAL_AI_BASE_URL = "http://localhost:1234/v1"
-LOCAL_AI_MODEL_NAME = "llama-3.2-3b-instruct"
+LOCAL_AI_MODEL_NAME = "qwen/qwen3-coder-30b"
 
 # -----------------------------------
 

@@ -5,20 +5,20 @@ from sklearn.linear_model import LogisticRegression
 from sklearn.multiclass import OneVsRestClassifier
 from sklearn.metrics import classification_report, accuracy_score, hamming_loss
 import joblib 
-import datetime # <--- NEW IMPORT
+import datetime 
 
 # --- File Naming ---
 # Generate a timestamp string (e.g., '20251110_172100')
 timestamp = datetime.datetime.now().strftime("%Y%m%d_%H%M%S")
 
 # Define file names using the timestamp for better traceability
-MODEL_FILENAME = f'multi_label_classifier_{timestamp}.joblib'
-VECTORIZER_FILENAME = f'tfidf_vectorizer_{timestamp}.joblib'
+MODEL_FILENAME = f'models/multi_label_classifier_{timestamp}.joblib'
+VECTORIZER_FILENAME = f'models/tfidf_vectorizer_{timestamp}.joblib'
 # -------------------
 
 # 1. Load the Labeled Data
 try:
-    df = pd.read_excel("silaju_train_labeled_300.xlsx")
+    df = pd.read_excel("data/processed/silaju_train_labeled_300.xlsx")
 except FileNotFoundError:
     print("Error: silaju_train_labeled_300.xlsx not found. Please ensure the path is correct.")
     exit()

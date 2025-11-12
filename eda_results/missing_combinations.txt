@@ -1,0 +1,12 @@
+Missing combinations for columns: is_creative,is_enthusiast,is_business,is_ecomm,is_policy
+Total missing: 9 of 32 possible
+
+00000
+00010
+00011
+01010
+01011
+10011
+10111
+11011
+11101

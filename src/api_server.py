@@ -9,7 +9,7 @@ import json
 
 # --- CONFIGURATION ---
 # NOTE: Replace the timestamp placeholder with your actual timestamp
-MODEL_TIMESTAMP = '20251110_201203'
+MODEL_TIMESTAMP = '20251112_093029'
 
 MODEL_PATH = f'models/multi_label_classifier_{MODEL_TIMESTAMP}.joblib'
 VECTORIZER_PATH = f'models/tfidf_vectorizer_{MODEL_TIMESTAMP}.joblib'

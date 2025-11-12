@@ -12,3 +12,5 @@ token.pickle
 
 # Virtual environments
 .venv
+data/processed/silaju_train_labeled_300-llama.2-5.xlsx
+data/.DS_Store

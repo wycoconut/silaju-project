@@ -1,0 +1,6 @@
+total_rows: 300
+observed_combinations: 23
+possible_combinations: 32
+missing_combinations: 9
+entropy_bits: 3.4430211121905723
+gini_index: 0.8682888888888889
