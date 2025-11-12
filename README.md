@@ -12,6 +12,11 @@ Small project that trains and serves a multi-label classifier for text (email de
 - `data/` — raw and processed datasets.
 - `.config/credential.example.json` — example credentials file (see below).
 
+## How Flow
+
+![Project WorkFlow](screenshots/silaju-project-flow.jpg)
+*How each component is used in the project to create a multi-label classifier AI model*
+
 ## Requirements
 
 - Python: >= 3.13 (see `pyproject.toml`)
