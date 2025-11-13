@@ -14,13 +14,15 @@ Small project that trains and serves a multi-label classifier for text (email de
 
 ## Workflow Diagram
 
-![Project WorkFlow](screenshots/silaju-project-flow.jpg)
+![Project WorkFlow](screenshots/silaju-project-flow.jpg)<BR>
 *How each component is used in the project to create a multi-label classifier AI model*
 
 ## Videos
 
+SILAJU - AI-Powered Content Classification and Generation System<BR><BR>
 [![SILAJU - AI-Powered Content Classification and Generation System](https://img.youtube.com/vi/k6Mw0hBv_8I/0.jpg)](https://www.youtube.com/watch?v=k6Mw0hBv_8I)
 
+[EXPLAINER VIDEO] SILAJU - AI-Powered Content Classification and Generation System<BR><BR>
 [![\[EXPLAINER\]SILAJU - AI-Powered Content Classification and Generation System](https://img.youtube.com/vi/8MqnxaS48zA/0.jpg)](https://www.youtube.com/watch?v=8MqnxaS48zA)
 
 
